@@ -7,7 +7,7 @@
 
 ## 팀원 소개
 |김시은|김수민|박현준|이영민|
-|------|---|---|---|
+|:---:|:---:|:---:|:---:|
 |<img src="https://user-images.githubusercontent.com/88129850/200495787-191ec375-7d5a-415a-b241-b7ac3fa65553.png"  width="200" height="200"/>|사진|<img src="https://user-images.githubusercontent.com/88129850/200496082-b0a0c9d7-2912-4a51-99cd-234ee390e8e8.jpg"  width="200" height="200"/>|사진|
 |[`SE0115`](https://github.com/SE0115)|[`boostksm`](https://github.com/boostksm)|[`Darkeroe`](https://github.com/Darkeroe)|[`lass9436`](https://github.com/lass9436)|
 

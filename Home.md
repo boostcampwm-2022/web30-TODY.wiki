@@ -4,7 +4,7 @@
 ## 팀 이름이 멍냥냥냥이 된 이유는 머다냥?
 팀명을 짓기위해 팀원들의 여러가지 기호에 대해 이야기 나누어보다가 고양이랑 강아지 중에 더 좋은 동물 선택해보기로 했는데, 강아지를 선택한 인원이 한명, 고양이를 선택한 인원이 3명이라 `멍 x 1 + 냥 x 3` = `멍냥냥냥`이 되었습니냥 ^-^ ✌😺
 
-<img src="https://user-images.githubusercontent.com/57583282/200500346-dd9abe9b-59cb-459b-ab2a-7aa39e9321d9.jpg"  width="300" height="300"/>
+<img src="https://user-images.githubusercontent.com/57583282/200500596-c8f7e969-82f4-427a-8b06-ee87a2626cb7.jpg"  width="300" height="300"/>
 
 
 ## 우리 팀원이다멍 🦴

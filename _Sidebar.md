@@ -1,9 +1,11 @@
 # 멍냥냥냥😺
 ## 데일리 스크럼
 <details>
-<summary>### 1주차</summary>
+<summary>1주차</summary>
 <ul>
-<li>### 22.11.08 화</li>
+  <li>22.11.08 화</li>
+  <li>22.11.09 수</li>
+  <li>22.11.10 목</li>
 </ul>
 </details>
 ### 2주차

@@ -1,13 +1,8 @@
 # 멍냥냥냥😺
 ## 데일리 스크럼
-<details>
-<summary>1주차</summary>
 <ul>
-  <li>22.11.08 화</li>
-  <li>22.11.09 수</li>
-  <li>22.11.10 목</li>
+  <li><a href="https://github.com/boostcampwm-2022/web30-D1C3/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">1주차</a></li>
 </ul>
-</details>
 
 ## 스프린트
 

@@ -1,11 +1,49 @@
 # 😺 멍냥냥냥
-## 😉 데일리 스크럼
+
+## 데일리 스크럼
 <ul>
   <li><a href="https://github.com/boostcampwm-2022/web30-D1C3/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">1주차</a></li>
+  <li><a href="#">2주차</a></li>
+  <li><a href="#">3주차</a></li>
+  <li><a href="#">4주차</a></li>
+  <li><a href="#">5주차</a></li>
+  <li><a href="#">6주차</a></li>
 </ul>
 
-## ⭐ 스프린트
+## 스프린트 계획
+<ul>
+  <li><a href="#">1주차</a></li>
+  <li><a href="#">2주차</a></li>
+  <li><a href="#">3주차</a></li>
+  <li><a href="#">4주차</a></li>
+  <li><a href="#">5주차</a></li>
+  <li><a href="#">6주차</a></li>
+</ul>
 
-## 😊 팀 위클리 회고
+## 위클리 팀 회고
+<ul>
+  <li><a href="#">1주차</a></li>
+  <li><a href="#">2주차</a></li>
+  <li><a href="#">3주차</a></li>
+  <li><a href="#">4주차</a></li>
+  <li><a href="#">5주차</a></li>
+  <li><a href="#">6주차</a></li>
+</ul>
 
-## ✌ 개인 위클리 회고
+## 위클리 개인 회고
+<ul>
+  <li><a href="#">1주차</a></li>
+  <li><a href="#">2주차</a></li>
+  <li><a href="#">3주차</a></li>
+  <li><a href="#">4주차</a></li>
+  <li><a href="#">5주차</a></li>
+  <li><a href="#">6주차</a></li>
+</ul>
+
+## 피어세션
+<ul>
+  <li><a href="#">2주차</a></li>
+  <li><a href="#">3주차</a></li>
+  <li><a href="#">4주차</a></li>
+  <li><a href="#">5주차</a></li>
+</ul>

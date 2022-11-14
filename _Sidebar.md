@@ -17,8 +17,7 @@
 
 ## 스프린트 계획
 <ul>
-  <li><a href="#">1주차</a></li>
-  <li><a href="#">2주차</a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web30-D1C3/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D">2주차</a></li>
   <li><a href="#">3주차</a></li>
   <li><a href="#">4주차</a></li>
   <li><a href="#">5주차</a></li>
@@ -56,7 +55,7 @@
 ## 멘토링
 <ul>
   <li><a href="https://github.com/boostcampwm-2022/web30-D1C3/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">1주차</a></li>
-  <li><a href="#">2주차</a></li>
+  <li><a href="#">2주 차</a></li>
   <li><a href="#">3주차</a></li>
   <li><a href="#">4주차</a></li>
   <li><a href="#">5주차</a></li>

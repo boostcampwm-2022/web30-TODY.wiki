@@ -60,7 +60,7 @@
 ## 멘토링
 <ul>
   <li><a href="https://github.com/boostcampwm-2022/web30-D1C3/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">1주차</a></li>
-  <li><a href="#">2주차</a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web30-TODY/wiki/2%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">2주차</a></li>
   <li><a href="#">3주차</a></li>
   <li><a href="#">4주차</a></li>
   <li><a href="#">5주차</a></li>

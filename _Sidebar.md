@@ -1,4 +1,4 @@
-# 😺 멍냥냥냥
+# <a href="https://github.com/boostcampwm-2022/web30-TODY/wiki">😺 멍냥냥냥</a>
 <ul>
   <li><a href="#">😻 팀 소개</a></li>
   <li><a href="https://github.com/boostcampwm-2022/web30-D1C3/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99">😸 팀 규칙</a></li>

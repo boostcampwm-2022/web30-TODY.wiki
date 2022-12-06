@@ -17,7 +17,7 @@
 <ul>
   <li><a href="https://github.com/boostcampwm-2022/web30-TODY/wiki/%ED%99%94%EC%83%81-%EA%B3%B5%EC%9C%A0-%EA%B8%B0%EB%8A%A5-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0">화상 공유 기능 성능 개선</li>
   <li><a href="https://github.com/boostcampwm-2022/web30-TODY/wiki/CI-CD-%EA%B5%AC%EC%B6%95%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%83%9D%EC%82%B0%EC%84%B1-%ED%96%A5%EC%83%81">CI/CD 구축을 통한 생산성 향상</li>
-  <li><a href="https://github.com/boostcampwm-2022/web30-TODY/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4-%EB%A1%9C%EC%A7%81-%EB%B6%84%EB%A6%AC">FE 비즈니스 로직 분리</li>
+  <li><a href="https://github.com/boostcampwm-2022/web30-TODY/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4-%EB%A1%9C%EC%A7%81-%EB%B6%84%EB%A6%AC">프론트엔드 비즈니스 로직 분리</li>
   <li><a href="https://github.com/boostcampwm-2022/web30-TODY/wiki/SSL-%EC%9D%B8%EC%A6%9D%EC%84%9C%EC%99%80-NGINX">SSL 인증서와 NGINX</li>
 </ul>
 

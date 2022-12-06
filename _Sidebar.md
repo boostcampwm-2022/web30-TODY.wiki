@@ -8,6 +8,8 @@
 ## TODY
 <ul>
   <li><a href="https://docs.google.com/spreadsheets/d/1sh9HDYRXvFvYzaugHvjM9wuSp6k3y1MNy1BZRjQfGoA/edit#gid=0">🧾 백로그</li>
+  <li><a href="https://www.figma.com/file/mMIoAFfk3CakKlTc5cA77u/%EB%A9%8D%EB%83%A5%EB%83%A5%EB%83%A5?node-id=1%3A3">🎨 피그마</li>
+  <li><a href="https://www.notion.so/API-c5b65a3d61984e3d89a5b91bd7f83bff">🚩 API명세서</li>
 </ul>
 
 ## 데일리 스크럼

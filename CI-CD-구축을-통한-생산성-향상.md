@@ -300,8 +300,3 @@ app.listen(port, function () {
     - 프로세스 재시작 : `pm2 reload <프로세스 이름 or pid>`
     - 프로세스 목록 확인 : `pm2 list`
     - pm2 로그 확인 : `pm2 log`
-
-## 앞으로 더 해야하는 부분
-
-- 공통 : https 배포, CD에 .env파일 생성 작업 추가
-- 백엔드 : pm2 무중단 배포

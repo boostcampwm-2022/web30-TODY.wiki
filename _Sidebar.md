@@ -67,4 +67,5 @@
   <li><a href="https://github.com/boostcampwm-2022/web30-TODY/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">3주차</a></li>
   <li><a href="https://github.com/boostcampwm-2022/web30-TODY/wiki/4%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">4주차</a></li>
   <li><a href="https://github.com/boostcampwm-2022/web30-TODY/wiki/5%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">5주차</a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web30-TODY/wiki/6%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">6주차</a></li>
 </ul>

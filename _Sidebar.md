@@ -1,6 +1,6 @@
 # <a href="https://github.com/boostcampwm-2022/web30-TODY/wiki">😺 멍냥냥냥</a>
 <ul>
-  <li><a href="#">😻 팀 소개</a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web30-TODY/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C">😻 팀 소개</a></li>
   <li><a href="https://github.com/boostcampwm-2022/web30-D1C3/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99">😸 팀 규칙</a></li>
   <li><a href="https://github.com/boostcampwm-2022/web30-D1C3/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98">😽 팀 컨벤션</a></li>
 </ul>

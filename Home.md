@@ -1,16 +1,71 @@
-# 멍냥냥냥 🐾
-🔗 [팀 노션 바로가기](https://www.notion.so/web30-9921cca252714d4f99c59a7d38ba35d2?p=9e2c7dfa8417482a9c32c91f96240e91&pm=s)
+# 프로젝트 소개
+> [배포링크](https://tody.kr/)
 
-## 팀 이름이 멍냥냥냥이 된 이유는 머다냥?
-팀명을 짓기위해 팀원들의 여러가지 기호에 대해 이야기 나누어보다가 고양이랑 강아지 중에 더 좋은 동물 선택해보기로 했는데, 강아지를 선택한 인원이 한명, 고양이를 선택한 인원이 3명이라 `멍 x 1 + 냥 x 3` = `멍냥냥냥`이 되었습니냥 ^-^ ✌😺
+## TODY (TOgether stuDY)
 
-<img src="https://user-images.githubusercontent.com/57583282/200500596-c8f7e969-82f4-427a-8b06-ee87a2626cb7.jpg"  width="300" height="300"/>
+✏ **화상 공유 비대면 공부방 서비스**
+
+- **타깃**
+    - 혼자 공부를 할 때?
+        - 집중력이 떨어져 딴 짓을 하는 시간이 많아지는 사람
+        - 공부는 해야 하는데 혼자는 하기 싫은 사람
+        - 공부하다가 모르는 부분을 바로바로 질문하고 해결할 수 없다는 점이 불편한 사람
+        
+
+- **동기**
+    - 위와 같은 사람들을 위해 **화상 공유**를 통해 서로 공부하는 모습을 보며 동기부여를 받고, 어려운 부분에 대해 도움을 주고받을 수 있는 **웹 상의 공부방**이 있으면 좋겠다.
+    - 간단하게 공개적으로 사람을 모아 목적에 맞는 공부방을 개설하고 **함께 공부할 수 있는 서비스**가 있으면 좋겠다.
+    - 줌 회의실의 **접근성**과 디스코드 회의실의 **공개성**을 모두 가지는 화상 공유 서비스가 있으면 좋겠다.
+            
+
+- **목표**
+    - 사용자는 간단하게 **공부방을 생성**할 수 있고, 홈페이지에서 **채팅**을 통해 함께 공부할 사람을 모집할 수 있다.
+    - 사용자는 키워드로 공부방을 **검색**해서 비슷한 목적을 가진 사람들과 함께 공부할 수 있다.
+    - 각 공부방에서 최대 10명의 사용자가 **화상 공유**를 통해 문제 없이 소통할 수 있다.
 
 
-## 우리 팀원이다멍 🦴
+## 주요 기능
+
+### 화상 공유
+
+- **WebRTC**를 활용한 **화상 연결** 구현
+     ![공부방 채팅](https://user-images.githubusercontent.com/109154976/207522850-2fcf00f7-79d8-442a-ad47-c3ba0cf615ff.gif)
+
+
+### 실시간 채팅
+
+**1. 전체 사용자 간 채팅**
+
+- 전체 사용자 간 실시간 채팅은 공부방에 참여하기 전 채팅을 통해 **목적이나 목표가 맞는 사용자**끼리 만나 공부방을 생성하도록 유도하기 위한 기능이다.
+    ![전체채팅](https://user-images.githubusercontent.com/109154976/207523013-43401208-f896-4ed4-84ca-5c644d96c7cc.gif)
+
+
+
+**2. 공부방 내 사용자 간 채팅**
+
+- 비디오 공유를 할 수 없는 경우의 참여자 또한 소통이 가능하도록 **실시간 채팅 기능**을 제공한다.
+    ![공부방 채팅](https://user-images.githubusercontent.com/109154976/207522850-2fcf00f7-79d8-442a-ad47-c3ba0cf615ff.gif)
+
+    
+
+
+### 캔버스 공유
+
+- 공부방 내 참여자 간 **실시간 캔버스** 공유
+    ![캔버스 공유](https://user-images.githubusercontent.com/109154976/207522916-31fafde5-6a11-400f-9b83-b5d55e2beb91.gif)
+
+
+## 기술 스택
+
+![Untitled 2](https://user-images.githubusercontent.com/109154976/206093781-88aef41d-b9fd-4632-a07c-62b1b34faa07.png)
+
+## 아키텍처
+
+![image](https://user-images.githubusercontent.com/109154976/207525357-af7d36cb-e53e-49c8-9f2d-61484cd6aaa6.png)
+
+
+## 팀원
 |김시은|김수민|박현준|이영민|
 |:---:|:---:|:---:|:---:|
 |<img src="https://user-images.githubusercontent.com/88129850/200495787-191ec375-7d5a-415a-b241-b7ac3fa65553.png"  width="200" height="200"/>|<img src="https://user-images.githubusercontent.com/88129850/200497572-6e6e1476-5558-4a4a-be2a-3975e24f8b8d.png"  width="200" height="200"/>|<img src="https://user-images.githubusercontent.com/88129850/200496082-b0a0c9d7-2912-4a51-99cd-234ee390e8e8.jpg"  width="200" height="200"/>|<img src="https://user-images.githubusercontent.com/88129850/200498764-50d61c01-2ccf-44a0-91e0-99d50ae063dd.jpg"  width="200" height="200"/>|
 |[`SE0115`](https://github.com/SE0115)|[`boostksm`](https://github.com/boostksm)|[`Darkeroe`](https://github.com/Darkeroe)|[`lass9436`](https://github.com/lass9436)|
-
-## 서비스 소개

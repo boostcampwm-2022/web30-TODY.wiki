@@ -1,3 +1,5 @@
+💡 통합과 배포를 용이하게 하기 위해서 프로젝트 초기에 **GitHub Actions**를 활용한 **CI/CD** 파이프라인을 구축했습니다. CI를 통해 조기에 오류를 포착할 수 있었고, CD를 통해 재빠른 수동 테스트와 버그 수정을 할 수 있었습니다.
+
 # CI/CD 구축
 
 ![cd1](https://user-images.githubusercontent.com/109154976/205949125-c9aa7fea-a7cc-4575-ace3-4e7f1f36b38e.jpg)

@@ -1,5 +1,4 @@
 # 프로젝트 소개
-> [배포링크](https://tody.kr/)
 
 ## TODY (TOgether stuDY)
 

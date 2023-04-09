@@ -47,8 +47,8 @@
   <li><a href="https://github.com/boostcampwm-2022/web30-TODY/wiki/2%EC%A3%BC%EC%B0%A8-%EC%9C%84%ED%81%B4%EB%A6%AC-%ED%8C%80-%ED%9A%8C%EA%B3%A0">2주차</a></li>
   <li><a href="https://github.com/boostcampwm-2022/web30-TODY/wiki/3%EC%A3%BC%EC%B0%A8-%EC%9C%84%ED%81%B4%EB%A6%AC-%ED%8C%80-%ED%9A%8C%EA%B3%A0">3주차</a></li>
   <li><a href="https://github.com/boostcampwm-2022/web30-TODY/wiki/4%EC%A3%BC%EC%B0%A8-%EC%9C%84%ED%81%B4%EB%A6%AC-%ED%8C%80-%ED%9A%8C%EA%B3%A0">4주차</a></li>
-  <li><a href="#">5주차</a></li>
-  <li><a href="#">6주차</a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web30-TODY/wiki/5%EC%A3%BC%EC%B0%A8-%EC%9C%84%ED%81%B4%EB%A6%AC-%ED%8C%80-%ED%9A%8C%EA%B3%A0">5주차</a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web30-TODY/wiki/6%EC%A3%BC%EC%B0%A8-%EC%9C%84%ED%81%B4%EB%A6%AC-%ED%8C%80-%ED%9A%8C%EA%B3%A0">6주차</a></li>
 </ul>
 
 ## 위클리 개인 회고
